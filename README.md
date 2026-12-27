@@ -155,4 +155,4 @@ This is an independent project. It is not affiliated with, endorsed by or certif
 
 ## License
 
-[MIT](https://github.com/aachraf94/satim-python/blob/main/LICENSE). The fonts of the PDF receipt, [Tajawal](https://github.com/aachraf94/satim-python/blob/main/src/satim/receipts/fonts/OFL.txt) and a small part of [Noto Sans](https://github.com/aachraf94/satim-python/blob/main/src/satim/receipts/fonts/OFL-NotoSans.txt), have their own free licence.
+[MIT](https://github.com/aachraf94/satim-python/blob/main/LICENSE). The fonts of the PDF receipt, [Tajawal](https://github.com/aachraf94/satim-python/blob/main/src/satim/receipts/fonts/OFL.txt) and small parts of [Noto Sans](https://github.com/aachraf94/satim-python/blob/main/src/satim/receipts/fonts/OFL-NotoSans.txt) and [Noto Sans Tifinagh](https://github.com/aachraf94/satim-python/blob/main/src/satim/receipts/fonts/OFL-NotoSansTifinagh.txt), have their own free licence.

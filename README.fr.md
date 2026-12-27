@@ -157,4 +157,4 @@ Projet indépendant, sans lien avec SATIM ni le GIE Monétique, ni approuvé ou 
 
 ## Licence
 
-[MIT](LICENSE). Les polices du reçu PDF, [Tajawal](src/satim/receipts/fonts/OFL.txt) et une petite partie de [Noto Sans](src/satim/receipts/fonts/OFL-NotoSans.txt), ont leur propre licence libre.
+[MIT](LICENSE). Les polices du reçu PDF, [Tajawal](src/satim/receipts/fonts/OFL.txt) et de petites parties de [Noto Sans](src/satim/receipts/fonts/OFL-NotoSans.txt) et [Noto Sans Tifinagh](src/satim/receipts/fonts/OFL-NotoSansTifinagh.txt), ont leur propre licence libre.
