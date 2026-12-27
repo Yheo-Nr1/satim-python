@@ -31,7 +31,8 @@ def render(receipt: "Receipt") -> bytes:
     pdf.add_font("Tajawal", "", _FONTS / "Tajawal-Regular.ttf")
     pdf.add_font("Tajawal", "B", _FONTS / "Tajawal-Bold.ttf")
     pdf.add_font("SatimTamazight", "", _FONTS / "SatimTamazight-Regular.ttf")
-    pdf.set_fallback_fonts(["SatimTamazight"])
+    pdf.add_font("SatimTifinagh", "", _FONTS / "SatimTifinagh-Regular.ttf")
+    pdf.set_fallback_fonts(["SatimTamazight", "SatimTifinagh"])
     pdf.set_text_shaping(True)
     pdf.add_page()
 

@@ -80,6 +80,14 @@ def test_tamazight_letters_are_preserved_in_the_pdf() -> None:
     assert "".join(merchant.split()) in extracted
 
 
+def test_additional_tamazight_latin_and_tifinagh_letters_are_preserved() -> None:
+    merchant = "\u0163 \u0159 \u1e43 \u02b7 \u2d30 \u2d63 \u2d54"
+    reader = PdfReader(io.BytesIO(receipt(merchant=merchant).pdf()))
+
+    extracted = "".join(reader.pages[0].extract_text().split())
+    assert "".join(merchant.split()) in extracted
+
+
 def test_decomposed_tamazight_letters_are_composed_in_the_pdf() -> None:
     merchant = unicodedata.normalize("NFD", "Taẓrut")
     reader = PdfReader(io.BytesIO(receipt(merchant=merchant).pdf()))

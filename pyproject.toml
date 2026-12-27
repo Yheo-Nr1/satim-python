@@ -9,7 +9,12 @@ description = "Accept CIB and Edahabia card payments in Python through SATIM, th
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT AND OFL-1.1"  # OFL: the fonts of the receipts
-license-files = ["LICENSE", "src/satim/receipts/fonts/OFL.txt", "src/satim/receipts/fonts/OFL-NotoSans.txt"]
+license-files = [
+    "LICENSE",
+    "src/satim/receipts/fonts/OFL.txt",
+    "src/satim/receipts/fonts/OFL-NotoSans.txt",
+    "src/satim/receipts/fonts/OFL-NotoSansTifinagh.txt",
+]
 authors = [{ name = "Achraf Abdelkebir" }]
 keywords = ["satim", "cib", "edahabia", "algeria", "payment", "payment-gateway", "django", "fastapi", "flask"]
 classifiers = [
